@@ -346,7 +346,7 @@ function displayMovieGrid(movies, gridElement, listType = null) {
                             −
                         </button>
                         <span style="font-size: 0.875rem; color: rgba(255,255,255,0.9); min-width: 4rem; text-align: center;">
-                            👁️ <span id="watch-count-${movie.id}">${movie.no_of_times_watched || 0}</span>x
+                            ️ <span id="watch-count-${movie.id}">${movie.no_of_times_watched || 0}</span>x
                         </span>
                         <button onclick="updateWatchCount(${movie.id}, 'increment')" class="btn btn-primary" style="font-size: 0.75rem; padding: 0.25rem 0.5rem; width: 2rem; height: 2rem; display: flex; align-items: center; justify-content: center;">
                             +
@@ -522,7 +522,7 @@ function displayMovieDetails(movie, userMovie) {
                 
                 ${movie.vote_average ? `<p>⭐ ${movie.vote_average.toFixed(1)}/10 (TMDB Rating)</p>` : ''}
                 ${userMovie?.user_rating ? `<p>🎯 Your Rating: ${userMovie.user_rating}/10</p>` : ''}
-                ${userMovie?.no_of_times_watched > 0 ? `<p>👁️ Watched ${userMovie.no_of_times_watched} time(s)</p>` : ''}
+                ${userMovie?.no_of_times_watched > 0 ? `<p>️ Watched ${userMovie.no_of_times_watched} time(s)</p>` : ''}
                 
                 <h3 class="details-plot-title">Plot</h3>
                 <p class="details-plot">${movie.overview || 'No plot description available.'}</p>
